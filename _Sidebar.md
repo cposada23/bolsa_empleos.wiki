@@ -1,15 +1,15 @@
 **App Description**
-* [Home](https://github.com/davidblj/Bolsa-de-Empleos/wiki)
+* [Home](https://github.com/cposada23/bolsa_empleos/wiki)
 
 **Home**
-* [Home Page](https://github.com/davidblj/Bolsa-de-Empleos/wiki/Home-Page)
+* [Home Page](https://github.com/cposada23/bolsa_empleos/wiki/Home-Page)
 
 **Session**
 
-* [Login](https://github.com/davidblj/Bolsa-de-Empleos/wiki/Login)
-* [Register](https://github.com/davidblj/Bolsa-de-Empleos/wiki/Register)
+* [Login](https://github.com/cposada23/bolsa_empleos/wiki/Login)
+* [Register](https://github.com/cposada23/bolsa_empleos/wiki/Register)
 
 **Company**
 
-* [Company Profile](https://github.com/davidblj/Bolsa-de-Empleos/wiki/Company-Profile)
-* [Job Posting](https://github.com/davidblj/Bolsa-de-Empleos/wiki/Job-Posting)
+* [Company Profile](https://github.com/cposada23/bolsa_empleos/wiki/Company-Profile)
+* [Job Posting](https://github.com/cposada23/bolsa_empleos/wiki/Job-Posting)
