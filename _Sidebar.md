@@ -15,5 +15,5 @@
 * [Job Posting](https://github.com/cposada23/bolsa_empleos/wiki/Job-Posting)
 
 **Project Planning** 
-* [Company Profile](https://github.com/cposada23/bolsa_empleos/wiki/Company-Profile)
+* [Planning](https://github.com/cposada23/bolsa_empleos/wiki/Company-Profile)
 * [Sprint 1](https://github.com/cposada23/bolsa_empleos/wiki/Company-Profile)
